@@ -18,3 +18,4 @@ StarterGui
 - [MainMenuScreenGui.rbxm]
     - MainMenuClient (May already be included in the model)
 
+TODO: update the style of this code
